@@ -1,6 +1,22 @@
 # Pico Jukebox
 
-Program flow:
+## NOTICE!
+You need to create a file in `include/` called `Secrets.h` 
+to store the network SSID and password.
+Compilation will fail if this step is not completed.
+
+Copy the following contents into the `Secrets.h` file and replace with real values:
+
+```cpp
+// Credit https://stackoverflow.com/a/9702125
+extern const char* WIFI_SSID = "YOUR SSID HERE";
+extern const char* WIFI_PSWD = "YOUR PASSWORD HERE";
+extern const char* API_LINK = "YOUR.WEBSITE";
+// Make sure not to include http://, just write the domain or IP.
+```
+
+
+## Program flow
 
 - Startup:
     - Connect to wifi
